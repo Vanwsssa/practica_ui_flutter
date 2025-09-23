@@ -37,6 +37,11 @@ Muestra información útil al usuario, imágenes y barras de progreso que se act
 
 <img width="450" height="852" alt="image" src="https://github.com/user-attachments/assets/f76abca7-4852-4c1d-be91-81223ab32d44" />
 
+Agregue mi segunda activity:
+
+<img width="203" height="474" alt="image" src="https://github.com/user-attachments/assets/0585925a-8eb5-48dd-8e73-c238285c9b76" />
+
+
 Características Principales
 
 Navegación fluida: La app permite moverse fácilmente entre secciones usando un menú de navegación inferior.
