@@ -5,6 +5,7 @@ import 'screens/buttons_screen.dart'; // Fragment 2: Botones
 import 'screens/selection_screen.dart'; // Fragment 3: Elementos de selección
 import 'screens/list_screen.dart'; // Fragment 4: Listas
 import 'screens/info_screen.dart'; // Fragment 5: Elementos de información
+import 'second_screen.dart'; // Tu nueva pantalla en lib/
 
 void main() {
   runApp(const MyApp());
@@ -52,7 +53,24 @@ class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: _screens[_selectedIndex],
+      appBar: AppBar(title: const Text("Pantalla Principal")),
+      body: Column(
+        children: [
+          Expanded(child: _screens[_selectedIndex]),
+          const SizedBox(height: 10),
+          ElevatedButton(
+            onPressed: () {
+              // Navegar a la segunda pantalla
+              Navigator.push(
+                context,
+                MaterialPageRoute(builder: (context) => const SecondScreen()),
+              );
+            },
+            child: const Text("Ir a Segunda Pantalla"),
+          ),
+          const SizedBox(height: 10),
+        ],
+      ),
       bottomNavigationBar: BottomNavigationBar(
         currentIndex: _selectedIndex,
         onTap: _onItemTapped,

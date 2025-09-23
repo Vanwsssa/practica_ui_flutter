@@ -83,9 +83,7 @@ class _ButtonsScreenState extends State<ButtonsScreen> {
                   _mensaje = "¡ImageButton presionado! 🐧✨";
                 });
               },
-              icon: Image.network(
-                "https://upload.wikimedia.org/wikipedia/commons/8/83/Penguin_icon.png",
-              ),
+              icon: Image.asset("assets/bienvenida.png"),
               iconSize: 80,
             ),
           ],

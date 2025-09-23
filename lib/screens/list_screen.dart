@@ -62,11 +62,6 @@ class ListScreen extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 10),
-            // Imagen al final
-            Image.network(
-              "https://upload.wikimedia.org/wikipedia/commons/8/83/Penguin_icon.png",
-              height: 120,
-            ),
           ],
         ),
       ),

@@ -56,11 +56,6 @@ class _InfoScreenState extends State<InfoScreen> {
               textAlign: TextAlign.center,
             ),
             const SizedBox(height: 30),
-            // Imagen inicial
-            Image.network(
-              "https://upload.wikimedia.org/wikipedia/commons/8/83/Penguin_icon.png",
-              height: 120,
-            ),
             const SizedBox(height: 30),
             // ProgressBar
             LinearProgressIndicator(
@@ -79,10 +74,6 @@ class _InfoScreenState extends State<InfoScreen> {
                     style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
                   ),
                   const SizedBox(height: 10),
-                  Image.network(
-                    "https://upload.wikimedia.org/wikipedia/commons/4/45/Snoopy_dancing.png",
-                    height: 120,
-                  ),
                 ],
               ),
           ],
